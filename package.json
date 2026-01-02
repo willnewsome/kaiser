@@ -1,0 +1,23 @@
+{
+  "name": "kaisers-big-day",
+  "version": "1.0.0",
+  "description": "A cozy text-based black cat adventure game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "game",
+    "text-adventure",
+    "cat"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
